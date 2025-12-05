@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Service</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/f1a81501eb.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/f1a81501eb.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/f1a81501eb.js" crossorigin="anonymous"></script>
+    
+    <!--  يستحسن لما تبعتولي الحاجة بتاعتكم تحطو ال سي اس اس كده  -->
+    <style>
+        /*Body CSS*/
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+        }
+    
+        /* Header CSS */
+        header {
+            background: #E9D486;
+        }
+    
+        * {
+            padding: 0;
+            margin: 0;
+        }
+    
+        table {
+            border-collapse: collapse;
+            border-spacing: 0;
+            width: 100%;
+            margin: 0px;
+        }
+    
+        td {
+            background: #E9D486;
+        }
+    
+        tr {
+            background: #E9D486;
+        }
+    
+        i.fa-magnifying-glass {
+            margin-right: 10px;
+            font-size: 18px;
+            vertical-align: middle;
+        }
+    
+        input[type="text"] {
+            width: 700px;
+            height: 30px;
+            font-size: 15px;
+            color: #ffffff;
+            border: 2px;
+            border-radius: 7px;
+            padding: 5px;
+            background-color: #1d2638;
+        }
+    
+        a {
+            color: #1d2638;
+        }
+    
+        a:hover {
+            color: grey;
+        }
+    
+        #a1 {
+            font-size: 14px;
+        }
+    
+        #a2 {
+            font-size: 14px;
+        }
+    
+        #a3 {
+            font-size: 16px;
+        }
+    
+        /*Footer CSS*/
+        footer {
+            background-color: #1d2638;
+            width: 100%;
+            padding: 1rem;
+            /* Ensure it appears at the bottom after all content */
+            margin-top: auto;
+        }
+    
+        footer .verticalBoxes {
+            padding: 30px;
+            margin: 10px 0;
+            width: 80%;
+            margin: auto;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            color: #fff;
+            border-bottom: 2px solid gray;
+        }
+    
+        footer .verticalBoxes .box {
+            width: 25%;
+        }
+    
+        footer .verticalBoxes .box h3 {
+            font-size: 16px;
+            margin: 6px 0 14px 0;
+        }
+    
+        footer .verticalBoxes li {
+            margin: 5px 0;
+        }
+    
+        footer a {
+            text-decoration: none;
+            color: #ddd;
+            cursor: pointer;
+        }
+    
+        footer a:hover {
+            text-decoration: underline;
+            color: #fff;
+        }
+    
+        .privacy,
+        .rights {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    
+        .privacy a:not(:last-child) {
+            border-right: 1px solid gray;
+        }
+    
+        .privacy a {
+            padding: 0 5px;
+            margin: 10px 0 0 0;
+        }
+    
+        .rights {
+            color: #fff;
+            padding: 0 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <table  width="100%" height="40px">
+        <tr>
+            <td align="center" width="100px">
+                <img src="c:\Users\k1\Downloads\Amazon.png" alt="logo" title="logo" width="c:\Users\k1\Downloads\Amazon.png80px" height="55px">
+            </td> <!--LOGO-->
+            <td colspan="2" width="20px" align="center">
+                <form>
+                    <section>
+                        <i class="fa-solid fa-magnifying-glass" style="color: #1d2638;" title="Search"></i>
+                        <input type="text" placeholder="Search Amazon">
+                    </section>
+                </form>
+            </td> <!--SEARCH ICON & BAR-->
+            <td align="center" width="40px">
+                <form>
+                    <i class="fa-solid fa-flag-usa fa-xs" style="color: #1d2638;" title="English"></i>   
+                    <label>EN</label>
+                </form>
+            </td> <!--LANGUAGE-->
+            <td width="20px"></td>
+            <td align="center" width="110px">
+                <a id="a1"><b>Hello,</b></a>
+                <a href="Sign_in.html" id="a2">
+                     sign in
+                </a>
+                <br>
+                <a href="Account.html" id="a3">
+                    Your Account
+                </a>            
+            </td> <!--SIGN IN-->
+            <td width="20px"></td>
+            <td align="center" width="75px">
+                <i class="fa-solid fa-cart-plus" style="color: #1d2638;"></i>
+                <label>Cart</label>
+            </td> <!--CART-->
+            <td width="30px" align="center">
+                <a href="Categories.html">
+                    <i class="fa-solid fa-bars" style="color: #1d2638;"></i>
+                </a>                
+            </td> <!--CATEGORIES-->
+            <td width="80px"></td>
+        </tr>
+    </table>
+</header>
+    <div class="header">Customer Service</div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search Customer Service">
+        <button>search</button>
+    </div>
+
+    <div class="container">
+        <h2>What would you like help with today?</h2>
+        <div class="options">
+            <div class="option">
+                <img src="c:\Users\k1\Downloads\pexels-norma-mortenson-4391476.jpg" alt="delivery">
+                <p>A delivery, order or return</p>
+            </div>
+            <div class="option">
+                <img src="c:\Users\k1\Downloads\pexels-energepic-com-27411-2988232.jpg" alt="payment">
+                <p>payment, charges </p>
+            </div>
+            <div class="option">
+                <img src="c:\Users\k1\Downloads\istockphoto-1350595566-1024x1024.jpg" alt="security">
+                <p>address, security & privacy</p>
+            </div>
+            <div class="option">
+                <img src="c:\Users\k1\Downloads\istockphoto-1147350187-1024x1024.jpg" alt="accessibility">
+                <p>accessibility</p>
+            </div>
+            <div class="option">
+                <img src="c:\Users\k1\Downloads\pexels-markus-winkler-1430818-4160143.jpg" alt="Something else">
+                <p>something else</p>
+            </div>
+            <div class="option">
+                <img src="c:\Users\k1\Downloads\istockphoto-464650320-1024x1024.jpg" alt="login & password">
+                <p>login&password</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="verticalBoxes">
+            <div class="box">
+                <h3>Learn More About Us</h3>
+                <ul>
+                    <li><a href="">About Amazon</a></li>
+                    <li><a href="">Careers</a></li>
+                    <li><a href="">Amazon Science</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Shop With Us</h3>
+                <ul>
+                    <li><a href="account.html" target="_blank">Your account</a></li> <!-- Copy href="account.html" target="_blank" -->
+                    <li><a href="">Your purchases</a></li>
+                    <li><a href="">Your addresses</a></li>
+                    <li><a href="">Your lists</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Partner with us</h3>
+                <ul>
+                    <li><a href="">Protect and build your brand</a></li>
+                    <li><a href="">Advertise your products</a></li>
+                    <li><a href="">Sell on Amazon</a></li>
+                    <li><a href="">Ship with Amazon</a></li>
+                    <li><a href="">Supply to Amazon</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Let us help you</h3>
+                <ul>
+                    <li><a href="">Help</a></li>
+                    <li><a href="">Shipping Policies & Rates</a></li>
+                    <li><a href="">Returns & Exchanges</a></li>
+                    <li><a href="">Recalls & Product Safety Alerts</a></li>
+                    <li><a href="">Download the Amazon App</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="privacy">
+            <a>Conditions Of Use & Sale</a>
+            <a>Privacy Notice</a>
+            <a>Interest-Based Ads</a>
+        </div>
+        <div class="rights">
+            <i class="fa-regular fa-copyright"></i>
+            <p>1996-2024, Amazon.com, Inc. or its affiliates</p>
+        </div>
+    </footer>
+
+</body>
+</html>
